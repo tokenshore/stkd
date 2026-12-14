@@ -13,7 +13,7 @@ import shutil
 from setuptools import setup
 from setuptools.command.install import install
 
-REPO = "neul-labs/stkd"
+REPO = "tokenshore/stkd"
 BINARY_NAME = "gt"
 VERSION = "0.1.0"
 
@@ -123,7 +123,7 @@ setup(
     long_description_content_type="text/markdown",
     author="Neul Labs",
     author_email="hello@neullabs.com",
-    url="https://github.com/neul-labs/stkd",
+    url="https://github.com/tokenshore/stkd",
     license="Apache-2.0",
     classifiers=[
         "Development Status :: 4 - Beta",

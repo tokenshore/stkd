@@ -134,7 +134,7 @@ pub fn generate_stack_body(
     }
 
     body.push_str("\n---\n");
-    body.push_str("*Managed by [Stack](https://github.com/neul-labs/stkd)*\n");
+    body.push_str("*Managed by [Stack](https://github.com/tokenshore/stkd)*\n");
 
     body
 }

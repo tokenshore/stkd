@@ -84,7 +84,7 @@ gt sync  # Automatically rebases the stack
 === "From Source"
 
     ```bash
-    git clone https://github.com/neul-labs/stkd
+    git clone https://github.com/tokenshore/stkd
     cd stkd
     cargo install --path crates/stkd-cli
     ```

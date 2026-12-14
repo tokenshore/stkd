@@ -7,7 +7,7 @@
 
 Stack is an open-source, Graphite-compatible CLI that breaks large changes into small, reviewable PRs that stay in sync automatically. This Python package downloads the correct prebuilt binary for your platform (macOS, Linux) and installs it as the `gt` command.
 
-**[Website](https://stkd.neullabs.com)** · **[Documentation](https://docs.neullabs.com/stkd)** · **[GitHub](https://github.com/neul-labs/stkd)**
+**[Website](https://stkd.neullabs.com)** · **[Documentation](https://docs.neullabs.com/stkd)** · **[GitHub](https://github.com/tokenshore/stkd)**
 
 ---
 
@@ -116,12 +116,12 @@ Explore the rest of the Neul Labs developer tools:
 | [rpytest](https://github.com/neul-labs/rpytest) | Run your pytest suite faster. Change nothing. |
 | [rninja](https://github.com/neul-labs/rninja) | Drop-in Ninja replacement with built-in caching. |
 | [gity](https://github.com/neul-labs/gity) | Make large Git repositories feel instant. |
-| [grite](https://github.com/neul-labs/grite) | The issue tracker that lives in your repo. Built for AI agents. |
+| [grite](https://github.com/tokenshore/grite) | The issue tracker that lives in your repo. Built for AI agents. |
 
 Learn more at [neullabs.com](https://www.neullabs.com).
 
 ## License
 
-Apache-2.0. See [LICENSE](https://github.com/neul-labs/stkd/blob/main/LICENSE) for details.
+Apache-2.0. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.
 
 Built by [Neul Labs](https://www.neullabs.com).

@@ -285,7 +285,7 @@ main() {
     success "Release v$new_version complete!"
     echo ""
     echo "  crates.io:   https://crates.io/crates/stkd-cli/$new_version"
-    echo "  GitHub tag:   https://github.com/neul-labs/stkd/releases/tag/v$new_version"
+    echo "  GitHub tag:   https://github.com/tokenshore/stkd/releases/tag/v$new_version"
     echo ""
 }
 

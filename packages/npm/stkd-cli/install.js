@@ -11,7 +11,7 @@ const path = require('path');
 const https = require('https');
 const { execSync } = require('child_process');
 
-const REPO = 'neul-labs/stkd';
+const REPO = 'tokenshore/stkd';
 const BINARY_NAME = 'gt';
 const VERSION = require('./package.json').version;
 

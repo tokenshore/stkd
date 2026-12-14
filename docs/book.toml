@@ -11,8 +11,8 @@ build-dir = "book"
 create-missing = false
 
 [output.html]
-git-repository-url = "https://github.com/neul-labs/stkd"
-edit-url-template = "https://github.com/neul-labs/stkd/edit/main/docs/{path}"
+git-repository-url = "https://github.com/tokenshore/stkd"
+edit-url-template = "https://github.com/tokenshore/stkd/edit/main/docs/{path}"
 default-theme = "rust"
 preferred-dark-theme = "coal"
 smart-punctuation = true

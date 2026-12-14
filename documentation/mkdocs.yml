@@ -1,8 +1,8 @@
 site_name: Stack Documentation
 site_description: Stacked Diffs for Git - A Graphite-compatible CLI tool
 site_url: https://docs.neullabs.com/stkd/
-repo_url: https://github.com/neul-labs/stkd
-repo_name: neul-labs/stkd
+repo_url: https://github.com/tokenshore/stkd
+repo_name: tokenshore/stkd
 edit_uri: edit/main/documentation/docs/
 
 theme:
@@ -56,7 +56,7 @@ markdown_extensions:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/neul-labs/stkd
+      link: https://github.com/tokenshore/stkd
   generator: false
 
 copyright: Copyright &copy; 2024-2026 Neul Labs

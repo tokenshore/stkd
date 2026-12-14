@@ -189,7 +189,7 @@ See [Contributing](./contributing/README.md) for guidelines.
 
 ### Where do I report bugs?
 
-Open an issue on [GitHub](https://github.com/neul-labs/stkd/issues).
+Open an issue on [GitHub](https://github.com/tokenshore/stkd/issues).
 
 ### How do I request a feature?
 

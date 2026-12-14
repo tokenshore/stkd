@@ -46,7 +46,7 @@ pip install stkd-cli
 Download the latest binary or build from source automatically:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/neul-labs/stkd/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/tokenshore/stkd/main/install.sh | bash
 ```
 
 ## Build from Source
@@ -55,7 +55,7 @@ For the latest development version:
 
 ```bash
 # Clone the repository
-git clone https://github.com/neul-labs/stkd
+git clone https://github.com/tokenshore/stkd
 cd stkd
 
 # Build and install

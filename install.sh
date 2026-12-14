@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 #
 # Stkd Installation Script
-# https://github.com/neul-labs/stkd
+# https://github.com/tokenshore/stkd
 #
 # This script installs the Stkd CLI (gt) for managing stacked pull requests.
 #
 # Usage:
-#   curl -fsSL https://raw.githubusercontent.com/neul-labs/stkd/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/tokenshore/stkd/main/install.sh | bash
 #
 # Options:
 #   --help              Show this help message
@@ -18,7 +18,7 @@
 set -euo pipefail
 
 # Configuration
-REPO="neul-labs/stkd"
+REPO="tokenshore/stkd"
 BINARY_NAME="gt"
 INSTALL_DIR="${HOME}/.local/bin"
 VERSION=""

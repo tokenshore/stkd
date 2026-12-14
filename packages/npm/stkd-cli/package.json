@@ -20,7 +20,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/neul-labs/stkd.git"
+    "url": "https://github.com/tokenshore/stkd.git"
   },
   "keywords": [
     "git",
@@ -35,7 +35,7 @@
   "author": "Neul Labs <contact@neullabs.com>",
   "license": "Apache-2.0",
   "bugs": {
-    "url": "https://github.com/neul-labs/stkd/issues"
+    "url": "https://github.com/tokenshore/stkd/issues"
   },
   "homepage": "https://stkd.neullabs.com",
   "engines": {

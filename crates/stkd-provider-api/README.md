@@ -64,4 +64,4 @@ Implement the [`Provider`](https://docs.rs/stkd-provider-api/latest/stkd_provide
 
 ## License
 
-Apache-2.0. See [LICENSE](https://github.com/neul-labs/stkd/blob/main/LICENSE) for details.
+Apache-2.0. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.

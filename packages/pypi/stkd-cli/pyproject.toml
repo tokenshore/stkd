@@ -35,5 +35,5 @@ gt = "stkd_cli:main"
 [project.urls]
 Homepage = "https://stkd.neullabs.com"
 Documentation = "https://docs.neullabs.com/stkd"
-Repository = "https://github.com/neul-labs/stkd"
-Issues = "https://github.com/neul-labs/stkd/issues"
+Repository = "https://github.com/tokenshore/stkd"
+Issues = "https://github.com/tokenshore/stkd/issues"

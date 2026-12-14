@@ -6,7 +6,7 @@
 
 **Core library for Stack** — the foundational types and operations for managing stacked branches in Git repositories.
 
-`stkd-core` is the engine behind [Stack](https://github.com/neul-labs/stkd), an open-source CLI for managing stacked pull requests on GitHub and GitLab. It handles repository discovery, branch tracking, dependency management (DAG), rebase automation, metadata persistence, and configuration. It is provider-agnostic and intended to be consumed by the CLI, engine, server, and MCP crates.
+`stkd-core` is the engine behind [Stack](https://github.com/tokenshore/stkd), an open-source CLI for managing stacked pull requests on GitHub and GitLab. It handles repository discovery, branch tracking, dependency management (DAG), rebase automation, metadata persistence, and configuration. It is provider-agnostic and intended to be consumed by the CLI, engine, server, and MCP crates.
 
 ---
 
@@ -71,4 +71,4 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## License
 
-Apache-2.0. See [LICENSE](https://github.com/neul-labs/stkd/blob/main/LICENSE) for details.
+Apache-2.0. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.

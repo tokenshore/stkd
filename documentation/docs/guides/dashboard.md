@@ -28,7 +28,7 @@ The server is a separate binary from the CLI:
 cargo install stkd-server
 
 # Or from source
-git clone https://github.com/neul-labs/stkd
+git clone https://github.com/tokenshore/stkd
 cd stkd
 cargo install --path crates/stkd-server
 ```
@@ -318,7 +318,7 @@ The dashboard exposes a REST API for integrations:
 ```bash
 # Get stacks for a repository
 curl -H "Authorization: Bearer $TOKEN" \
-  https://stkd.company.com/api/repos/neul-labs/stkd/stacks
+  https://stkd.company.com/api/repos/tokenshore/stkd/stacks
 
 # Get details for a specific stack
 curl -H "Authorization: Bearer $TOKEN" \

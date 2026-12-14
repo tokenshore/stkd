@@ -66,4 +66,4 @@ Add to your MCP client configuration (e.g., Claude Code, Claude Desktop, Cursor)
 
 ## License
 
-Apache-2.0. See [LICENSE](https://github.com/neul-labs/stkd/blob/main/LICENSE) for details.
+Apache-2.0. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.

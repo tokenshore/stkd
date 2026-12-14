@@ -51,7 +51,7 @@ Stack aims for command-level compatibility with Graphite. Most commands work ide
 cargo install stkd-cli
 
 # Or from source
-git clone https://github.com/neul-labs/stkd
+git clone https://github.com/tokenshore/stkd
 cd stkd
 cargo install --path crates/stkd-cli
 ```
@@ -284,6 +284,6 @@ gt auth login github
 
 ## Getting Help
 
-- [Stack Issues](https://github.com/neul-labs/stkd/issues)
-- [Stack Discussions](https://github.com/neul-labs/stkd/discussions)
+- [Stack Issues](https://github.com/tokenshore/stkd/issues)
+- [Stack Discussions](https://github.com/tokenshore/stkd/discussions)
 - [FAQ](../reference/faq.md)

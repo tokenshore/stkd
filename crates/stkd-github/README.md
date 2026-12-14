@@ -39,7 +39,7 @@ use stkd_provider_api::{Provider, RepoId, CreateMergeRequest};
 #[tokio::main]
 async fn main() -> Result<(), Box<dyn std::error::Error>> {
     let provider = GitHubProvider::new("ghp_xxxxxxxx")?;
-    let repo_id = RepoId::from("neul-labs/stkd");
+    let repo_id = RepoId::from("tokenshore/stkd");
 
     let mr = provider.create_mr(
         &repo_id,
@@ -64,4 +64,4 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## License
 
-Apache-2.0. See [LICENSE](https://github.com/neul-labs/stkd/blob/main/LICENSE) for details.
+Apache-2.0. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.

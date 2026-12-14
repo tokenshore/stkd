@@ -1,6 +1,6 @@
 # Stack CLI — Stacked Diffs for GitHub and GitLab
 
-[![CI](https://github.com/neul-labs/stkd/actions/workflows/ci.yml/badge.svg)](https://github.com/neul-labs/stkd/actions/workflows/ci.yml)
+[![CI](https://github.com/tokenshore/stkd/actions/workflows/ci.yml/badge.svg)](https://github.com/tokenshore/stkd/actions/workflows/ci.yml)
 [![Crates.io](https://img.shields.io/crates/v/stkd-cli.svg)](https://crates.io/crates/stkd-cli)
 [![npm](https://img.shields.io/npm/v/stkd-cli.svg)](https://www.npmjs.com/package/stkd-cli)
 [![PyPI](https://img.shields.io/pypi/v/stkd-cli.svg)](https://pypi.org/project/stkd-cli/)
@@ -10,7 +10,7 @@
 
 **Stacked diffs. Simplified.** An open-source, Graphite-compatible CLI for managing stacked pull requests on GitHub and GitLab. Break large changes into small, reviewable PRs that stay in sync automatically. Self-hosted. Multi-platform. AI-ready.
 
-**[Website](https://stkd.neullabs.com)** · **[Documentation](https://docs.neullabs.com/stkd)** · **[GitHub](https://github.com/neul-labs/stkd)**
+**[Website](https://stkd.neullabs.com)** · **[Documentation](https://docs.neullabs.com/stkd)** · **[GitHub](https://github.com/tokenshore/stkd)**
 
 ## Why Stacked Diffs?
 
@@ -41,7 +41,7 @@ npm install -g stkd-cli
 pip install stkd-cli
 
 # Or quick install (downloads binary or builds from source)
-curl -fsSL https://raw.githubusercontent.com/neul-labs/stkd/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/tokenshore/stkd/main/install.sh | bash
 
 # Or build from source
 cargo install --path crates/stkd-cli
@@ -164,7 +164,7 @@ crates/
 ## Contributing
 
 ```bash
-git clone https://github.com/neul-labs/stkd
+git clone https://github.com/tokenshore/stkd
 cd stkd
 cargo build
 cargo test
@@ -182,9 +182,13 @@ Explore the rest of the Neul Labs developer tools:
 | [rpytest](https://github.com/neul-labs/rpytest) | Run your pytest suite faster. Change nothing. |
 | [rninja](https://github.com/neul-labs/rninja) | Drop-in Ninja replacement with built-in caching. |
 | [gity](https://github.com/neul-labs/gity) | Make large Git repositories feel instant. |
-| [grite](https://github.com/neul-labs/grite) | The issue tracker that lives in your repo. Built for AI agents. |
+| [grite](https://github.com/tokenshore/grite) | The issue tracker that lives in your repo. Built for AI agents. |
 
 Learn more at [neullabs.com](https://www.neullabs.com).
+
+## Related projects
+
+stkd stands on its own: nothing here requires any other project. It is maintained in the [tokenshore](https://github.com/tokenshore) organization alongside other tools for building software with AI agents.
 
 ## License
 

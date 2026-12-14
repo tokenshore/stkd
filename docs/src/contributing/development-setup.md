@@ -41,7 +41,7 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
 ```bash
 # Clone the repository
-git clone https://github.com/neul-labs/stkd
+git clone https://github.com/tokenshore/stkd
 cd stkd
 
 # Build in debug mode

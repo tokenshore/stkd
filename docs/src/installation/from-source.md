@@ -47,20 +47,20 @@ cargo install stkd-cli
 
 ```bash
 # Latest release
-cargo install --git https://github.com/neul-labs/stkd stkd-cli
+cargo install --git https://github.com/tokenshore/stkd stkd-cli
 
 # Specific version
-cargo install --git https://github.com/neul-labs/stkd --tag v0.1.0 stkd-cli
+cargo install --git https://github.com/tokenshore/stkd --tag v0.1.0 stkd-cli
 
 # Development version
-cargo install --git https://github.com/neul-labs/stkd --branch main stkd-cli
+cargo install --git https://github.com/tokenshore/stkd --branch main stkd-cli
 ```
 
 ### Local Development
 
 ```bash
 # Clone the repository
-git clone https://github.com/neul-labs/stkd
+git clone https://github.com/tokenshore/stkd
 cd stkd
 
 # Build in debug mode

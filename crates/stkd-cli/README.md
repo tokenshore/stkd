@@ -8,7 +8,7 @@
 
 **Stack** is an open-source CLI for managing **stacked pull requests** on GitHub and GitLab. Break large changes into small, reviewable PRs that stay in sync automatically. Stack is **Graphite-compatible** (the binary is named `gt`) and supports GitHub, GitLab, and self-hosted GitLab instances.
 
-**[Website](https://stkd.neullabs.com)** · **[Documentation](https://docs.neullabs.com/stkd)** · **[GitHub](https://github.com/neul-labs/stkd)**
+**[Website](https://stkd.neullabs.com)** · **[Documentation](https://docs.neullabs.com/stkd)** · **[GitHub](https://github.com/tokenshore/stkd)**
 
 ---
 
@@ -75,18 +75,18 @@ pip install stkd-cli
 
 ### Binary Download
 
-Download prebuilt binaries from [GitHub Releases](https://github.com/neul-labs/stkd/releases).
+Download prebuilt binaries from [GitHub Releases](https://github.com/tokenshore/stkd/releases).
 
 ### Quick Install Script
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/neul-labs/stkd/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/tokenshore/stkd/main/install.sh | bash
 ```
 
 ### Build from Source
 
 ```bash
-git clone https://github.com/neul-labs/stkd
+git clone https://github.com/tokenshore/stkd
 cd stkd
 cargo install --path crates/stkd-cli
 ```
@@ -171,12 +171,12 @@ Explore the rest of the Neul Labs developer tools:
 | [rpytest](https://github.com/neul-labs/rpytest) | Run your pytest suite faster. Change nothing. |
 | [rninja](https://github.com/neul-labs/rninja) | Drop-in Ninja replacement with built-in caching. |
 | [gity](https://github.com/neul-labs/gity) | Make large Git repositories feel instant. |
-| [grite](https://github.com/neul-labs/grite) | The issue tracker that lives in your repo. Built for AI agents. |
+| [grite](https://github.com/tokenshore/grite) | The issue tracker that lives in your repo. Built for AI agents. |
 
 Learn more at [neullabs.com](https://www.neullabs.com).
 
 ## License
 
-Apache-2.0. See [LICENSE](https://github.com/neul-labs/stkd/blob/main/LICENSE) for details.
+Apache-2.0. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.
 
 Built by [Neul Labs](https://www.neullabs.com).

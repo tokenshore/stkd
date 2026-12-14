@@ -381,10 +381,15 @@ impl Repository {
             .load_branch(name)?
             .ok_or_else(|| Error::BranchNotTracked(name.to_string()))?;
 
-        // Remove from parent's children
+        // Replace this branch with its tracked children in the parent's child list.
         if self.storage.is_tracked(&info.parent) {
             self.storage.update_branch(&info.parent, |p| {
                 p.remove_child(name);
+                for child in &info.children {
+                    if self.storage.is_tracked(child) {
+                        p.add_child(child);
+                    }
+                }
             })?;
         }
 

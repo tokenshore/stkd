@@ -256,3 +256,121 @@ fn test_help_command() {
     // Should contain usage information
     assert!(stdout.contains("Usage") || stdout.contains("usage"));
 }
+
+#[test]
+fn test_track_existing_branch() {
+    let ctx = TestContext::with_stkd();
+    run_git(&ctx.path, &["branch", "plain"]);
+    run_stkd_success(&ctx.path, &["track", "plain"]);
+
+    let output = run_stkd_success(&ctx.path, &["info", "plain", "--json"]);
+    let info: serde_json::Value = serde_json::from_slice(&output.stdout).unwrap();
+    assert_eq!(info["parent"], "main");
+    assert!(ctx.branch_exists("plain"));
+}
+
+#[test]
+fn test_track_missing_branch() {
+    let ctx = TestContext::with_stkd();
+    let output = run_stkd(&ctx.path, &["track", "does-not-exist"]);
+    assert_eq!(output.status.code(), Some(1));
+    assert!(String::from_utf8_lossy(&output.stderr).contains("Branch not found"));
+}
+
+#[test]
+fn test_untrack_reparents_children() {
+    let ctx = TestContext::with_stkd();
+    for branch in ["a", "b", "c"] {
+        run_stkd_success(&ctx.path, &["create", branch]);
+        ctx.commit_file(&format!("{branch}.txt"), branch, &format!("Add {branch}"));
+    }
+    run_stkd_success(&ctx.path, &["checkout", "b"]);
+    run_stkd_success(&ctx.path, &["create", "d"]);
+    ctx.commit_file("d.txt", "d", "Add d");
+    run_stkd_success(&ctx.path, &["checkout", "a"]);
+    run_stkd_success(&ctx.path, &["create", "sibling"]);
+    ctx.commit_file("sibling.txt", "sibling", "Add sibling");
+
+    run_stkd_success(&ctx.path, &["untrack", "b"]);
+
+    for branch in ["c", "d"] {
+        let output = run_stkd_success(&ctx.path, &["info", branch, "--json"]);
+        let info: serde_json::Value = serde_json::from_slice(&output.stdout).unwrap();
+        assert_eq!(info["parent"], "a");
+    }
+    let output = run_stkd_success(&ctx.path, &["info", "a", "--json"]);
+    let info: serde_json::Value = serde_json::from_slice(&output.stdout).unwrap();
+    let mut children: Vec<&str> = info["children"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|child| child.as_str().unwrap())
+        .collect();
+    children.sort_unstable();
+    assert_eq!(children, vec!["c", "d", "sibling"]);
+    assert!(ctx.branch_exists("b"));
+    assert!(!run_stkd(&ctx.path, &["info", "b", "--json"])
+        .status
+        .success());
+}
+
+#[test]
+fn test_untrack_untracked_branch() {
+    let ctx = TestContext::with_stkd();
+    run_git(&ctx.path, &["branch", "plain"]);
+    let output = run_stkd(&ctx.path, &["untrack", "plain"]);
+    assert_eq!(output.status.code(), Some(1));
+    let stderr = String::from_utf8_lossy(&output.stderr);
+    assert!(stderr.contains("not tracked"));
+    assert!(stderr.contains("gt track"));
+    assert!(ctx.branch_exists("plain"));
+}
+
+#[test]
+fn test_untrack_leaf_preserves_sibling() {
+    let ctx = TestContext::with_stkd();
+    run_stkd_success(&ctx.path, &["create", "a"]);
+    ctx.commit_file("a.txt", "a", "Add a");
+    run_stkd_success(&ctx.path, &["create", "leaf"]);
+    run_stkd_success(&ctx.path, &["checkout", "a"]);
+    run_stkd_success(&ctx.path, &["create", "sibling"]);
+    run_stkd_success(&ctx.path, &["untrack", "leaf"]);
+
+    let output = run_stkd_success(&ctx.path, &["info", "a", "--json"]);
+    let info: serde_json::Value = serde_json::from_slice(&output.stdout).unwrap();
+    assert_eq!(info["children"], serde_json::json!(["sibling"]));
+    assert!(ctx.branch_exists("leaf"));
+}
+
+#[test]
+fn test_untrack_reparents_to_trunk() {
+    let ctx = TestContext::with_stkd();
+    run_stkd_success(&ctx.path, &["create", "a"]);
+    ctx.commit_file("a.txt", "a", "Add a");
+    run_stkd_success(&ctx.path, &["create", "b"]);
+    run_stkd_success(&ctx.path, &["untrack", "a"]);
+
+    let output = run_stkd_success(&ctx.path, &["info", "b", "--json"]);
+    let info: serde_json::Value = serde_json::from_slice(&output.stdout).unwrap();
+    assert_eq!(info["parent"], "main");
+    assert!(ctx.branch_exists("a"));
+}
+
+#[test]
+fn test_force_delete_reparents_children() {
+    let ctx = TestContext::with_stkd();
+    for branch in ["a", "b", "c"] {
+        run_stkd_success(&ctx.path, &["create", branch]);
+        ctx.commit_file(&format!("{branch}.txt"), branch, &format!("Add {branch}"));
+    }
+    run_stkd_success(&ctx.path, &["checkout", "a"]);
+    run_stkd_success(&ctx.path, &["delete", "b", "--force"]);
+
+    let output = run_stkd_success(&ctx.path, &["info", "c", "--json"]);
+    let info: serde_json::Value = serde_json::from_slice(&output.stdout).unwrap();
+    assert_eq!(info["parent"], "a");
+    let output = run_stkd_success(&ctx.path, &["info", "a", "--json"]);
+    let info: serde_json::Value = serde_json::from_slice(&output.stdout).unwrap();
+    assert_eq!(info["children"], serde_json::json!(["c"]));
+    assert!(!ctx.branch_exists("b"));
+}

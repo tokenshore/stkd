@@ -41,6 +41,16 @@ Complete reference for Stack dashboard configuration options.
 | `GITLAB_CLIENT_SECRET` | GitLab OAuth application secret | For GitLab login |
 | `GITLAB_URL` | GitLab instance URL | `https://gitlab.com` |
 
+### Webhooks
+
+| Variable | Description | Required |
+|----------|-------------|----------|
+| `GITHUB_WEBHOOK_SECRET` | Secret configured on the GitHub webhook; used to verify the `X-Hub-Signature-256` HMAC | To receive GitHub webhooks |
+| `GITLAB_WEBHOOK_SECRET` | Secret token configured on the GitLab webhook; compared against `X-Gitlab-Token` | To receive GitLab webhooks |
+
+Webhooks for a provider are rejected with `401 Unauthorized` unless the
+matching secret is set and the request carries a valid signature/token.
+
 ### Frontend
 
 | Variable | Description | Default |

@@ -59,6 +59,12 @@ reqwest = { workspace = true }
 # Hashing
 md5 = "0.7"
 
+# Webhook signature verification
+hmac = "0.12"
+sha2 = "0.10"
+hex = "0.4"
+subtle = "2.6"
+
 # WebSocket support
 futures = "0.3"
 

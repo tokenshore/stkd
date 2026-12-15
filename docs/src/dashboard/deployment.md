@@ -224,7 +224,11 @@ volumes:
 
 ## Webhooks Setup
 
-For real-time updates, configure webhooks:
+For real-time updates, configure webhooks. Each provider requires a shared
+secret: generate one (for example `openssl rand -hex 32`) and set it both on
+the webhook and in the server environment. Webhooks are rejected with
+`401 Unauthorized` when the secret is not configured on the server or the
+request's signature/token does not match.
 
 ### GitHub
 
@@ -232,6 +236,7 @@ For real-time updates, configure webhooks:
 2. Add webhook:
    - URL: `https://stack.example.com/api/webhooks/github`
    - Content type: `application/json`
+   - Secret: the value of `GITHUB_WEBHOOK_SECRET`
    - Events: Pull requests, Push, Status
 3. Save
 
@@ -240,6 +245,7 @@ For real-time updates, configure webhooks:
 1. Go to Settings → Webhooks
 2. Add webhook:
    - URL: `https://stack.example.com/api/webhooks/gitlab`
+   - Secret token: the value of `GITLAB_WEBHOOK_SECRET`
    - Trigger: Merge request events, Push events, Pipeline events
 3. Save
 

@@ -21,6 +21,36 @@ pub struct ServerConfig {
     pub jwt_expiry_days: i64,
     /// OAuth configuration
     pub oauth: OAuthConfig,
+    /// Webhook verification configuration
+    #[serde(default)]
+    pub webhooks: WebhookConfig,
+}
+
+/// Webhook verification secrets.
+///
+/// Incoming webhooks for a provider are only accepted when the matching
+/// secret is configured; otherwise they are rejected.
+#[derive(Clone, Default, Serialize, Deserialize)]
+pub struct WebhookConfig {
+    /// Secret used to verify GitHub `X-Hub-Signature-256` HMAC signatures
+    pub github_secret: Option<String>,
+    /// Secret token compared against GitLab's `X-Gitlab-Token` header
+    pub gitlab_secret: Option<String>,
+}
+
+impl std::fmt::Debug for WebhookConfig {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("WebhookConfig")
+            .field(
+                "github_secret",
+                &self.github_secret.as_ref().map(|_| "<redacted>"),
+            )
+            .field(
+                "gitlab_secret",
+                &self.gitlab_secret.as_ref().map(|_| "<redacted>"),
+            )
+            .finish()
+    }
 }
 
 /// OAuth provider configuration.
@@ -57,6 +87,10 @@ impl ServerConfig {
     /// - `BASE_URL`: Public URL (default: "http://localhost:3000")
     /// - `JWT_EXPIRY_DAYS`: Token expiry in days (default: 7)
     /// - `STACK_DEV_MODE`: Set to "1" to allow insecure defaults for development
+    /// - `GITHUB_WEBHOOK_SECRET`: Secret for verifying GitHub webhooks. If unset,
+    ///   GitHub webhooks are rejected.
+    /// - `GITLAB_WEBHOOK_SECRET`: Secret token for verifying GitLab webhooks. If
+    ///   unset, GitLab webhooks are rejected.
     pub fn from_env() -> Result<Self> {
         let database =
             DatabaseConfig::from_env().context("Failed to load database configuration")?;
@@ -132,6 +166,10 @@ impl ServerConfig {
                 .and_then(|d| d.parse().ok())
                 .unwrap_or(7),
             oauth: OAuthConfig { github, gitlab },
+            webhooks: WebhookConfig {
+                github_secret: non_empty_env("GITHUB_WEBHOOK_SECRET"),
+                gitlab_secret: non_empty_env("GITLAB_WEBHOOK_SECRET"),
+            },
         })
     }
 
@@ -149,6 +187,12 @@ impl ServerConfig {
                 github: None,
                 gitlab: None,
             },
+            webhooks: WebhookConfig::default(),
         }
     }
+}
+
+/// Read an environment variable, treating empty values as unset.
+fn non_empty_env(name: &str) -> Option<String> {
+    std::env::var(name).ok().filter(|v| !v.is_empty())
 }

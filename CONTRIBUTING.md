@@ -64,4 +64,10 @@ Open an issue tagged `question` if you're unsure about:
 - Architecture or design decisions
 - Whether a feature is planned
 
-Reaching the maintainer privately: **me@dipankar.name**.
+For security matters, use [private vulnerability reporting](https://github.com/tokenshore/stkd/security/advisories/new). For anything else, open an issue.
+
+## Releasing
+
+1. Add the changes under `## [Unreleased]` in `CHANGELOG.md`, then rename that section to `## [X.Y.Z] - YYYY-MM-DD` and add a fresh `## [Unreleased]` above it.
+2. Merge that to `main`, then tag and push: `git tag vX.Y.Z && git push origin vX.Y.Z`.
+3. The release workflow builds the binaries and creates the GitHub Release with that changelog section as its notes, then publishes to crates.io, npm, PyPI and the Homebrew tap. If the `## [X.Y.Z]` section is missing, the release job fails and nothing is published.

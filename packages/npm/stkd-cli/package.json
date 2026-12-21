@@ -33,7 +33,7 @@
     "graphite"
   ],
   "author": "Neul Labs <contact@neullabs.com>",
-  "license": "Apache-2.0",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/tokenshore/stkd/issues"
   },

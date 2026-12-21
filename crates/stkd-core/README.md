@@ -2,7 +2,7 @@
 
 [![crates.io](https://img.shields.io/crates/v/stkd-core.svg)](https://crates.io/crates/stkd-core)
 [![docs.rs](https://docs.rs/stkd-core/badge.svg)](https://docs.rs/stkd-core)
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/tokenshore/stkd/blob/main/LICENSE)
 
 **Core library for Stack** — the foundational types and operations for managing stacked branches in Git repositories.
 
@@ -71,4 +71,4 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## License
 
-Apache-2.0. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.
+MIT. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.

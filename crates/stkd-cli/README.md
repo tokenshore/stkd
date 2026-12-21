@@ -4,7 +4,7 @@
 [![npm](https://img.shields.io/npm/v/stkd-cli.svg)](https://www.npmjs.com/package/stkd-cli)
 [![PyPI](https://img.shields.io/pypi/v/stkd-cli.svg)](https://pypi.org/project/stkd-cli/)
 [![docs.rs](https://docs.rs/stkd-cli/badge.svg)](https://docs.rs/stkd-cli)
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/tokenshore/stkd/blob/main/LICENSE)
 
 **Stack** is an open-source CLI for managing **stacked pull requests** on GitHub and GitLab. Break large changes into small, reviewable PRs that stay in sync automatically. Stack is **Graphite-compatible** (the binary is named `gt`) and supports GitHub, GitLab, and self-hosted GitLab instances.
 
@@ -177,6 +177,6 @@ Learn more at [neullabs.com](https://www.neullabs.com).
 
 ## License
 
-Apache-2.0. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.
+MIT. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.
 
 Built by [Neul Labs](https://www.neullabs.com).

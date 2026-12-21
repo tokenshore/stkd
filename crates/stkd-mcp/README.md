@@ -2,7 +2,7 @@
 
 [![crates.io](https://img.shields.io/crates/v/stkd-mcp.svg)](https://crates.io/crates/stkd-mcp)
 [![docs.rs](https://docs.rs/stkd-mcp/badge.svg)](https://docs.rs/stkd-mcp)
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/tokenshore/stkd/blob/main/LICENSE)
 
 **MCP server for Stack** — exposes `gt` operations as Model Context Protocol tools for AI agents and IDE integrations.
 
@@ -66,4 +66,4 @@ Add to your MCP client configuration (e.g., Claude Code, Claude Desktop, Cursor)
 
 ## License
 
-Apache-2.0. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.
+MIT. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.

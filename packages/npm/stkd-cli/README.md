@@ -1,7 +1,7 @@
 # stkd-cli — Stack CLI for Stacked Pull Requests (npm install gt)
 
 [![npm](https://img.shields.io/npm/v/stkd-cli.svg)](https://www.npmjs.com/package/stkd-cli)
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/tokenshore/stkd/blob/main/LICENSE)
 
 **Stack CLI distributed via npm** — Install the `gt` binary for managing stacked pull requests on GitHub and GitLab.
 
@@ -127,6 +127,6 @@ Learn more at [neullabs.com](https://www.neullabs.com).
 
 ## License
 
-Apache-2.0. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.
+MIT. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.
 
 Built by [Neul Labs](https://www.neullabs.com).

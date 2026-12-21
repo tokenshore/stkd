@@ -2,7 +2,7 @@
 
 [![crates.io](https://img.shields.io/crates/v/stkd-provider-api.svg)](https://crates.io/crates/stkd-provider-api)
 [![docs.rs](https://docs.rs/stkd-provider-api/badge.svg)](https://docs.rs/stkd-provider-api)
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/tokenshore/stkd/blob/main/LICENSE)
 
 **Provider API traits and types for Stack** — enables pluggable Git hosting provider support for GitHub, GitLab, and custom platforms.
 
@@ -64,4 +64,4 @@ Implement the [`Provider`](https://docs.rs/stkd-provider-api/latest/stkd_provide
 
 ## License
 
-Apache-2.0. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.
+MIT. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.

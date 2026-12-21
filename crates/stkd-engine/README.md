@@ -2,7 +2,7 @@
 
 [![crates.io](https://img.shields.io/crates/v/stkd-engine.svg)](https://crates.io/crates/stkd-engine)
 [![docs.rs](https://docs.rs/stkd-engine/badge.svg)](https://docs.rs/stkd-engine)
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/tokenshore/stkd/blob/main/LICENSE)
 
 **Programmatic engine for Stack** — exposes `gt` operations as reusable library functions for multi-agent harnesses, CI systems, and IDE plugins.
 
@@ -73,4 +73,4 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## License
 
-Apache-2.0. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.
+MIT. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.

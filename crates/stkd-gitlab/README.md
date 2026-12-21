@@ -2,7 +2,7 @@
 
 [![crates.io](https://img.shields.io/crates/v/stkd-gitlab.svg)](https://crates.io/crates/stkd-gitlab)
 [![docs.rs](https://docs.rs/stkd-gitlab/badge.svg)](https://docs.rs/stkd-gitlab)
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/tokenshore/stkd/blob/main/LICENSE)
 
 **GitLab integration for Stack** — full support for GitLab merge requests, pipelines, reviews, and self-hosted instances.
 
@@ -68,4 +68,4 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## License
 
-Apache-2.0. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.
+MIT. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.

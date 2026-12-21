@@ -8,7 +8,7 @@ Stack is designed to be workflow-compatible with Graphite. If you're currently u
 
 | Graphite | Stack |
 |----------|-------|
-| Closed source | Open source (Apache-2.0) |
+| Closed source | Open source (MIT) |
 | Requires account | No account needed |
 | Cloud-dependent | Self-hostable |
 | GitHub only | GitHub + GitLab |

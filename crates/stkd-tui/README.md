@@ -2,7 +2,7 @@
 
 [![crates.io](https://img.shields.io/crates/v/stkd-tui.svg)](https://crates.io/crates/stkd-tui)
 [![docs.rs](https://docs.rs/stkd-tui/badge.svg)](https://docs.rs/stkd-tui)
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/tokenshore/stkd/blob/main/LICENSE)
 
 **Terminal UI for Stack** — interactive stacked diffs browser built with Ratatui.
 
@@ -55,4 +55,4 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## License
 
-Apache-2.0. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.
+MIT. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.

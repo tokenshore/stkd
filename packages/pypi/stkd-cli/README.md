@@ -1,7 +1,7 @@
 # stkd-cli — Stack CLI for Stacked Pull Requests (pip install gt)
 
 [![PyPI](https://img.shields.io/pypi/v/stkd-cli.svg)](https://pypi.org/project/stkd-cli/)
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/tokenshore/stkd/blob/main/LICENSE)
 
 **Stack CLI distributed via PyPI** — Install the `gt` binary for managing stacked pull requests on GitHub and GitLab.
 
@@ -122,6 +122,6 @@ Learn more at [neullabs.com](https://www.neullabs.com).
 
 ## License
 
-Apache-2.0. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.
+MIT. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.
 
 Built by [Neul Labs](https://www.neullabs.com).

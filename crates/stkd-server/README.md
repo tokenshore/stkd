@@ -2,7 +2,7 @@
 
 [![crates.io](https://img.shields.io/crates/v/stkd-server.svg)](https://crates.io/crates/stkd-server)
 [![docs.rs](https://docs.rs/stkd-server/badge.svg)](https://docs.rs/stkd-server)
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/tokenshore/stkd/blob/main/LICENSE)
 
 **Web API server for the Stack dashboard** — provides REST API and WebSocket support for managing stacks, repositories, and organizations.
 
@@ -47,4 +47,4 @@ STKD_PORT=8080 cargo run -p stkd-server
 
 ## License
 
-Apache-2.0. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.
+MIT. See [LICENSE](https://github.com/tokenshore/stkd/blob/main/LICENSE) for details.

@@ -57,11 +57,11 @@ async-trait = { workspace = true }
 reqwest = { workspace = true }
 
 # Hashing
-md5 = "0.7"
+md5 = "0.8"
 
 # Webhook signature verification
-hmac = "0.12"
-sha2 = "0.10"
+hmac = "0.13"
+sha2 = "0.11"
 hex = "0.4"
 subtle = "2.6"
 
@@ -69,7 +69,7 @@ subtle = "2.6"
 futures = "0.3"
 
 # Synchronization
-parking_lot = "0.12"
+parking_lot = "0.13"
 
 [dev-dependencies]
 tempfile = { workspace = true }

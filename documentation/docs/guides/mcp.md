@@ -61,17 +61,20 @@ For other MCP clients, configure the server directly:
 {
   "mcpServers": {
     "stkd": {
-      "command": "stkd-mcp-server",
-      "args": [],
-      "env": {
-        "STKD_REPO_PATH": "/path/to/repo"
-      }
+      "command": "stkd-mcp",
+      "args": []
     }
   }
 }
 ```
 
-The `stkd-mcp-server` binary ships with the Stack installation.
+The `stkd-mcp` binary is built from the `stkd-mcp` crate and is installed separately from the `gt` CLI:
+
+```bash
+cargo install stkd-mcp
+```
+
+The server operates on the Git repository in its working directory, so start it from (or configure your client's working directory to) the repository you want it to manage.
 
 ---
 
@@ -464,7 +467,7 @@ Add to Claude Desktop configuration:
 {
   "mcpServers": {
     "stkd": {
-      "command": "stkd-mcp-server"
+      "command": "stkd-mcp"
     }
   }
 }
@@ -517,7 +520,7 @@ The MCP server runs with the same permissions as the user who started it. It can
 
 ### Scope Limitations
 
-The server only operates within the configured repository path (`STKD_REPO_PATH`). It cannot access files outside this directory.
+The server opens the repository in its current working directory. It does not take a repository path setting, so run it from the repository you want it to operate on.
 
 ### Authentication
 
@@ -532,12 +535,12 @@ The MCP server uses the same authentication as the CLI:
 
 ### "MCP server not found"
 
-Ensure `stkd-mcp-server` is in your PATH:
+Ensure `stkd-mcp` is in your PATH:
 
 ```bash
-which stkd-mcp-server
+which stkd-mcp
 # If not found:
-cargo install stkd-cli  # Includes MCP server
+cargo install stkd-mcp  # The gt CLI (stkd-cli) does not include the MCP server
 ```
 
 ### "Repository not initialized"
